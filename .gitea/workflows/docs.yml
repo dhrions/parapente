@@ -7,6 +7,8 @@ on:
     paths:
       - 'docs/**'
       - '.gitea/workflows/docs.yml'
+      - '.repo-meta.json'
+      - 'parapente.png'
   workflow_dispatch:
 
 jobs:

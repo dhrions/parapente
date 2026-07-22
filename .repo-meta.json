@@ -1,0 +1,17 @@
+{
+  "title": "Parapente",
+  "description": "Documentation parapente : manuel de préparation au BPC et méthode d'analyse météo",
+  "category": "Projets Personnels & Contenu",
+  "status": "active",
+  "icon": "🪂",
+  "tags": [
+    "parapente",
+    "bpc",
+    "meteo",
+    "documentation"
+  ],
+  "links": {
+    "repository": "https://gitea.dhrions.fr/dhrions/parapente"
+  },
+  "image": "parapente.png"
+}
