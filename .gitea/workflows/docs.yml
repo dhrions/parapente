@@ -63,3 +63,35 @@ jobs:
           chmod -R 755 /deploy/dhrions/parapente
           echo "Deployment complete!"
           ls -la /deploy/dhrions/parapente/
+
+      - name: Deploy project metadata and icon
+        run: |
+          # Copy .repo-meta.json if it exists at the repo root
+          if [ -f ".repo-meta.json" ]; then
+            cp .repo-meta.json /deploy/dhrions/parapente/.repo-meta.json
+            echo "Deployed .repo-meta.json"
+
+            # Extract image field and copy the icon if specified
+            ICON=$(node -e "try{const m=JSON.parse(require('fs').readFileSync('.repo-meta.json','utf8'));if(m.image)console.log(m.image)}catch(e){}")
+            if [ -n "$ICON" ] && [ -f "$ICON" ]; then
+              cp "$ICON" /deploy/dhrions/parapente/"$ICON"
+              echo "Deployed icon: $ICON"
+            fi
+          fi
+
+      - name: Trigger repos-meta index regeneration
+        if: success()
+        env:
+          GITEA_TOKEN: ${{ secrets.REPOS_META_DISPATCH_TOKEN }}
+        run: |
+          HTTP_CODE=$(curl -s -o /dev/null -w "%{http_code}" \
+            -X POST \
+            -H "Authorization: token ${GITEA_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d '{"ref":"main"}' \
+            "https://gitea.dhrions.fr/api/v1/repos/dhrions/repos-meta/actions/workflows/docs.yml/dispatches")
+          if [ "$HTTP_CODE" = "204" ] || [ "$HTTP_CODE" = "200" ]; then
+            echo "Successfully triggered repos-meta index regeneration"
+          else
+            echo "::warning::Failed to trigger repos-meta index regeneration (HTTP $HTTP_CODE). The project index may not be updated."
+          fi
