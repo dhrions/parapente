@@ -1,0 +1,40 @@
+= Parapente
+Dhrions
+Version 1.0.0, 22/07/2026
+
+> Documentation personnelle de parapente : manuel de préparation au brevet de pilote confirmé (BPC) et méthode d'analyse météo avant un vol.
+
+== ⚡ TL;DR
+
+* 📚 Regroupe deux corpus AsciiDoc publiés via Antora : le manuel de préparation au BPC (questions ouvertes, glossaire) et une méthode d'analyse météo
+* 🎯 Quand : réviser le BPC ou préparer l'analyse météo d'une journée de vol
+* 🌐 Consultation : https://docs.dhrions.fr/parapente/
+* 🚀 Build local : `npm run docs` puis ouvrir `docs/build/parapente/main/index.html`
+
+== 🔍 Vue d'ensemble
+
+Ce dépôt est purement documentaire : il ne contient aucun code applicatif.
+Le contenu est rédigé en AsciiDoc, organisé en modules Antora et déployé
+automatiquement sur https://docs.dhrions.fr/parapente/ à chaque push sur `main`.
+
+== 📖 Contenu
+
+* 📘 `docs/modules/manuel-bpc` — manuel de préparation au brevet de pilote confirmé : questions ouvertes (mécanique du vol, aérodynamique) et glossaire
+* 🌦️ `docs/modules/methode-meteo` — méthode d'analyse météo : échelles d'analyse, phénomènes météorologiques, démarche avant un vol
+* 🖼️ `assets/` — sources des schémas (draw.io)
+
+== 💻 Utilisation
+
+Construire le site de documentation en local :
+
+[source,bash]
+----
+npm run docs
+----
+
+Puis ouvrir `docs/build/parapente/main/index.html` dans un navigateur.
+
+Autres scripts disponibles :
+
+* 🧹 `npm run docs:clean` — supprime le build local
+* 🔁 `npm run docs:rebuild` — nettoie puis reconstruit
