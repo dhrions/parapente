@@ -14,7 +14,8 @@ content:
   # - url: https://git-service.com/org/repo-y.git # needs to be the root of a git repository
 ui:
   bundle:
-    url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
-    snapshot: true
+    # Bundle vendorisé localement (build reproductible) — pour le mettre à jour :
+    # curl -sL -o ui-bundle.zip "https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable"
+    url: ./ui-bundle.zip
 output:
   dir: ./build

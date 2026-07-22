@@ -13,5 +13,9 @@
     "antora"
   ],
   "author": "Dhrions",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "@antora/cli": "3.1.14",
+    "@antora/site-generator": "3.1.14"
+  }
 }
