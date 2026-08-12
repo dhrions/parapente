@@ -1,0 +1,30 @@
+= Checklists
+:description: Checklists de parapente (inventaire matériel, prévol) inspirées des « Décisions absurdes »
+:keywords: Parapente, checklist, sécurité, décisions absurdes
+
+Dans _Les Décisions absurdes_, Christian Morel étudie des décisions collectives dont l'issue est
+désastreuse alors même que chaque personne impliquée disposait des informations et des
+compétences nécessaires pour l'éviter.
+Une part importante de ces échecs ne vient ni d'un manque de connaissance ni d'une négligence,
+mais de mécanismes cognitifs et collectifs banals : autopersuasion, dérive progressive d'une
+routine, illusion de contrôle, ou simple oubli sous l'effet du stress ou de la précipitation.
+
+L'aéronautique a répondu à ce type d'échec par un outil simple : la checklist.
+Elle ne remplace pas la compétence ni le jugement du pilote, mais elle protège contre l'oubli et
+contre la tentation de sauter une étape parce que « d'habitude ça va ».
+Les deux checklists de cette section transposent ce principe au parapente : une pour préparer son
+matériel avant de partir voler, une autre à dérouler juste avant le décollage.
+
+== xref:inventaire-materiel.adoc[Checklist d'inventaire du matériel]
+
+À utiliser en préparant son sac, avant de partir sur le site de vol.
+
+== xref:prevol.adoc[Checklist prévol]
+
+À dérouler sur le site, juste avant le décollage.
+
+== Comment utiliser ces checklists
+
+* Les dérouler dans l'ordre, sans sauter d'étape même si elle paraît superflue ce jour-là.
+* Les lire à voix haute si l'on vole en groupe : la verbalisation limite l'autopersuasion (« je suis sûr que j'ai vérifié »).
+* Ne pas les considérer comme acquises par cœur : une checklist mémorisée dérive avec le temps sans qu'on s'en aperçoive.

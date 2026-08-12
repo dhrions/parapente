@@ -1,0 +1,54 @@
+= Checklist prévol
+:description: Checklist prévol de parapente, à dérouler juste avant le décollage
+:keywords: Parapente, checklist, prévol, décollage, sécurité
+
+Cette checklist se déroule sur le site, juste avant le décollage — après l'analyse météo
+(cf. xref:methode-meteo:index.adoc[Méthode d'analyse météo]) et l'inventaire du matériel
+(cf. xref:inventaire-materiel.adoc[Checklist d'inventaire du matériel]).
+
+TIP: Pensée pour être imprimée et cochée au feutre (plastifiée) : chaque ligne a une case vide à cocher.
+
+== Avant de s'équiper
+
+[cols="8%,92%"]
+|===
+| |Vidange urinaire
+| |Démêlage
+| |Chaussures lacées et nouées
+|===
+
+== Radio
+
+[cols="8%,92%"]
+|===
+| |Rangée
+| |Test radio
+| |Bouton d'appel en place
+|===
+
+== Variomètre
+
+[cols="8%,92%"]
+|===
+| |En place
+| |Connecté à mon téléphone
+|===
+
+== Attaches
+
+[cols="8%,92%"]
+|===
+| |Sellette bas gauche
+| |Sellette bas droit
+| |Sellette milieu
+| |Cocon
+| |Poitrine
+| |Casque
+|===
+
+== Parachute de secours
+
+[cols="8%,92%"]
+|===
+| |Poignée en place et accessible
+|===

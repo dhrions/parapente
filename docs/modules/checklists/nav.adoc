@@ -1,0 +1,3 @@
+* xref:index.adoc[Checklists]
+** xref:inventaire-materiel.adoc[Inventaire du matériel]
+** xref:prevol.adoc[Prévol]

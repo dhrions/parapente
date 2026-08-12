@@ -6,3 +6,8 @@
 .Méthode d'analyse météo
 * xref:methode-meteo:index.adoc[☁️ Guide d'analyse météorologique]
 * xref:methode-meteo:example-puy-de-dome.adoc[⛰️ Exemple : Puy de Dôme]
+
+.Checklists
+* xref:checklists:index.adoc[✅ Checklists]
+* xref:checklists:inventaire-materiel.adoc[🎒 Inventaire du matériel]
+* xref:checklists:prevol.adoc[🛫 Prévol]

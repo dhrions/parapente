@@ -1,0 +1,49 @@
+= Checklist d'inventaire du matériel
+:description: Checklist d'inventaire du matériel de parapente avant de partir voler
+:keywords: Parapente, checklist, matériel, inventaire
+
+Cette checklist se déroule en préparant son sac, avant de partir sur le site de vol — pas une fois
+sur place, où l'on ne peut plus rattraper un oubli sans faire demi-tour.
+
+TIP: Pensée pour être imprimée et cochée au feutre (plastifiée) : chaque ligne a une case vide à cocher.
+
+== Matériel de vol
+
+[cols="8%,92%"]
+|===
+| |Voile (aile), repliée correctement
+| |Sellette
+| |Parachute de secours
+| |Casque
+| |Gants
+|===
+
+== Instruments et communication
+
+[cols="8%,92%"]
+|===
+| |Variomètre
+| |Radio
+| |Téléphone
+| |Batterie externe
+|===
+
+== Vêtements et protection
+
+[cols="8%,92%"]
+|===
+| |VTP
+| |Veste ullfrotté
+| |Cache-cou
+| |Chaussures
+| |Lunettes de soleil
+| |Crème solaire
+| |Baume à lèvres
+|===
+
+== Documents et sécurité
+
+[cols="8%,92%"]
+|===
+| |Kit d'arbrissage
+|===
