@@ -6,10 +6,11 @@ Version 1.0.0, 22/07/2026
 
 == ⚡ TL;DR
 
-* 📚 Regroupe deux corpus AsciiDoc publiés via Antora : le manuel de préparation au BPC (questions ouvertes, glossaire) et une méthode d'analyse météo
-* 🎯 Quand : réviser le BPC ou préparer l'analyse météo d'une journée de vol
-* 🌐 Consultation : https://docs.dhrions.fr/parapente/
-* 🚀 Build local : `npm run docs` puis ouvrir `docs/build/parapente/main/index.html`
+Réunit de quoi préparer le brevet de pilote confirmé (BPC) et chaque vol : un manuel de révision
+du BPC (questions ouvertes, glossaire), une méthode d'analyse météo avant un vol, et des
+checklists de matériel et de prévol, inspirées des _Décisions absurdes_ de Christian Morel,
+contre les oublis et l'autopersuasion. Le tout est rédigé en AsciiDoc et consultable sur
+https://docs.dhrions.fr/dhrions/parapente/.
 
 == 🔍 Vue d'ensemble
 
