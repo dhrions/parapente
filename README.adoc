@@ -8,14 +8,13 @@ Dhrions
 Réunit de quoi préparer le brevet de pilote confirmé (BPC) et chaque vol : un manuel de révision
 du BPC (questions ouvertes, glossaire), une méthode d'analyse météo avant un vol, et des
 checklists de matériel et de prévol, inspirées des _Décisions absurdes_ de Christian Morel,
-contre les oublis et l'autopersuasion. Le tout est rédigé en AsciiDoc et consultable sur
-https://docs.dhrions.fr/dhrions/parapente/.
+contre les oublis et l'autopersuasion. Le tout est rédigé en AsciiDoc et se consulte en
+construisant le site en local (section « Utilisation »).
 
 == 🔍 Vue d'ensemble
 
 Ce dépôt est purement documentaire : il ne contient aucun code applicatif.
-Le contenu est rédigé en AsciiDoc, organisé en modules Antora et déployé
-automatiquement sur https://docs.dhrions.fr/parapente/ à chaque push sur `main`.
+Le contenu est rédigé en AsciiDoc et organisé en modules Antora.
 
 == 📖 Contenu
 
