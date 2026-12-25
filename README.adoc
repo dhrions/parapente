@@ -1,6 +1,5 @@
 = Parapente
 Dhrions
-Version 1.0.0, 22/07/2026
 
 > Documentation personnelle de parapente : manuel de préparation au brevet de pilote confirmé (BPC) et méthode d'analyse météo avant un vol.
 
